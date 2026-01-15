@@ -8,7 +8,7 @@
     /* outline: 1px solid red;  */
     margin: 0 auto;
     width: 100%;
-    max-width: 1440px; 
+    max-width: 1140px; 
     
     /* 📍 Максимальная ширина для контейнера */
 }
@@ -75,10 +75,7 @@ header span {
     display: flex;
    flex-direction: column;
    justify-content: center;
-   padding: 0 0 0 50px;
-  
-
-   gap: 65px;
+   gap: 60px;
 
     /* 📍 Свойствa flexbox для отступов между элементами select, .info-wrapper и .skills-wrapper  */
 }
